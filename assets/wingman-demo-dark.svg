@@ -1,60 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="You say: reply to Anna, say Thursday works. Wingman clicks Reply, types the answer, asks before sending, then sends it.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-label="You say: reply to Anna, say Thursday works. The Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends it.">
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F5F5F7}
-.q{fill:#AEAEB2}.b{font-weight:600}
-.a{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
-#voice{animation-name:voice}#reply{animation-name:reply}#cover{animation-name:cover}
-#ask{animation-name:ask}#sent{animation-name:sent}#wing{animation-name:wing}
-#r1{animation-name:r1}#r2{animation-name:r2}#r3{animation-name:r3}
+.q{fill:#A1A1A6}.b{font-weight:600}.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;fill:#A1A1A6}
+.a{animation-duration:15s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
 .ring{fill:none;stroke:#F5F5F7;stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0}
-@keyframes voice{0%,3%{opacity:0}8%,94%{opacity:1}100%{opacity:0}}
-@keyframes reply{0%,22%{opacity:0}25%,94%{opacity:1}100%{opacity:0}}
-@keyframes cover{0%,26%{transform:translateX(0);animation-timing-function:steps(34,end)}50%,100%{transform:translateX(260px)}}
-@keyframes ask{0%,62%{opacity:0}65%,76%{opacity:1}78%,100%{opacity:0}}
-@keyframes sent{0%,77%{opacity:0}80%,94%{opacity:1}100%{opacity:0}}
-@keyframes wing{0%,11%{transform:translate(640px,425px)}20%,52%{transform:translate(300px,247px)}60%,67%{transform:translate(566px,350px)}74%,94%{transform:translate(452px,421px)}100%{transform:translate(640px,425px)}}
-@keyframes r1{0%,20%{opacity:0;transform:scale(.3)}21%{opacity:.7}26%,100%{opacity:0;transform:scale(1.6)}}
-@keyframes r2{0%,60%{opacity:0;transform:scale(.3)}61%{opacity:.7}66%,100%{opacity:0;transform:scale(1.6)}}
-@keyframes r3{0%,74%{opacity:0;transform:scale(.3)}75%{opacity:.7}80%,100%{opacity:0;transform:scale(1.6)}}
+#cover{animation-name:cover}#wing{animation-name:wing}
+@keyframes cover{0%,26%{transform:translateX(0);animation-timing-function:steps(34,end)}50%,100%{transform:translateX(264px)}}
+@keyframes wing{0%,11%{transform:translate(470px,400px)}20%,52%{transform:translate(238px,211px)}60%,94%{transform:translate(484px,314px)}100%{transform:translate(470px,400px)}}
+@keyframes reply{0%,22%{opacity:0}23.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes cap1{0%,13%{opacity:0}14.5%{opacity:1}22%{opacity:1}24%,100%{opacity:0}}
+@keyframes cap2{0%,26%{opacity:0}27.5%{opacity:1}50%{opacity:1}52%,100%{opacity:0}}
+@keyframes confirm{0%,63%{opacity:0}64.5%{opacity:1}75%{opacity:1}77%,100%{opacity:0}}
+@keyframes st0{0%{opacity:1}3%{opacity:1}5%,100%{opacity:0}}
+@keyframes st1{0%,4%{opacity:0}5.5%{opacity:1}9%{opacity:1}11%,100%{opacity:0}}
+@keyframes st2{0%,10%{opacity:0}11.5%{opacity:1}61%{opacity:1}63%,100%{opacity:0}}
+@keyframes st3{0%,63%{opacity:0}64.5%{opacity:1}75%{opacity:1}77%,100%{opacity:0}}
+@keyframes st4{0%,81%{opacity:0}82.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes ph{0%{opacity:1}3%{opacity:1}5%,100%{opacity:0}}
+@keyframes heard{0%,5%{opacity:0}6.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes card{0%,9%{opacity:0}10.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes mic{0%,4%{opacity:0;transform:scale(.3)}5%{opacity:.7}10%,100%{opacity:0;transform:scale(1.7)}}
+@keyframes r1{0%,20%{opacity:0;transform:scale(.3)}21%{opacity:.7}26%,100%{opacity:0;transform:scale(1.7)}}
+@keyframes r2{0%,77%{opacity:0;transform:scale(.3)}78%{opacity:.7}83%,100%{opacity:0;transform:scale(1.7)}}
+@keyframes r3{0%,75%{opacity:0;transform:scale(.3)}76%{opacity:.7}81%,100%{opacity:0;transform:scale(1.7)}}
+@keyframes d1{0%,11%{opacity:0}12.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes t2{0%,10%{opacity:0}11.5%{opacity:1}22%{opacity:1}24%,100%{opacity:0}}
+@keyframes d2{0%,22%{opacity:0}23.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes t3{0%,10%{opacity:0}11.5%{opacity:1}51%{opacity:1}53%,100%{opacity:0}}
+@keyframes d3{0%,51%{opacity:0}52.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes t4{0%,10%{opacity:0}11.5%{opacity:1}63%{opacity:1}65%,100%{opacity:0}}
+@keyframes w4{0%,63%{opacity:0}64.5%{opacity:1}76%{opacity:1}78%,100%{opacity:0}}
+@keyframes d4{0%,78%{opacity:0}79.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
+@keyframes t5{0%,10%{opacity:0}11.5%{opacity:1}83%{opacity:1}85%,100%{opacity:0}}
+@keyframes d5{0%,83%{opacity:0}84.5%{opacity:1}94%{opacity:1}96%,100%{opacity:0}}
 </style>
-<rect width="720" height="470" rx="24" fill="#161617"/>
-<g id="voice" class="a">
- <rect x="216" y="26" width="288" height="38" rx="19" fill="#232325" stroke="#38383A"/>
- <circle cx="238" cy="45" r="4" fill="#F5F5F7"/>
- <text x="252" y="50" font-size="13.5" class="b">“Reply to Anna. Say Thursday works.”</text>
+<defs><clipPath id="frame"><rect width="900" height="480" rx="22"/></clipPath><clipPath id="tc"><rect x="222" y="258" width="300" height="24"/></clipPath></defs>
+<rect width="900" height="480" rx="22" fill="#0E0E0F"/>
+<g clip-path="url(#frame)"><rect width="900" height="28" fill="#1E1E20" opacity=".75"/></g>
+<text x="20" y="18.500" font-size="12" class="b">Mail</text><text x="60" y="18.500" font-size="12">File</text><text x="94" y="18.500" font-size="12">Edit</text><text x="128" y="18.500" font-size="12">View</text>
+<path d="M3 3L25 9.500Q16 16 9.500 25Z" transform="translate(826 6.500) scale(.6)" fill="#F5F5F7"/><text x="884" y="18.500" font-size="12" text-anchor="end">10:43</text>
+
+<rect x="28" y="52" width="520" height="300" rx="14" fill="#1E1E20" stroke="#38383A"/>
+<circle cx="48" cy="70" r="4.500" fill="#38383A"/><circle cx="62" cy="70" r="4.500" fill="#38383A"/><circle cx="76" cy="70" r="4.500" fill="#38383A"/>
+<text x="288" y="74" font-size="12" text-anchor="middle" class="q">Inbox</text>
+<path d="M28 88H548M190 88V352" stroke="#38383A"/>
+<rect x="36" y="96" width="146" height="50" rx="8" fill="#121213"/>
+<text x="48" y="117" font-size="12.500" class="b">Anna Mehta</text><text x="48" y="134" font-size="11.500" class="q">Meeting this week?</text>
+<text x="48" y="173" font-size="12.500">Rohan Iyer</text><text x="48" y="190" font-size="11.500" class="q">Invoice 2291</text>
+<text x="48" y="229" font-size="12.500">Priya Nair</text><text x="48" y="246" font-size="11.500" class="q">Design review notes</text>
+<text x="210" y="120" font-size="16" class="b">Meeting this week?</text>
+<text x="210" y="139" font-size="11.500" class="q">Anna Mehta, 10:42</text>
+<text x="210" y="168" font-size="13">Hi, can we meet Thursday at 3?</text>
+<rect x="210" y="184" width="66" height="28" rx="14" fill="#121213"/><text x="243" y="202.500" font-size="12" text-anchor="middle" class="b">Reply</text>
+<g class="a" style="animation-name:reply">
+ <rect x="210" y="226" width="322" height="110" rx="10" fill="#1E1E20" stroke="#38383A"/>
+ <text x="224" y="250" font-size="11.500" class="q">To: Anna Mehta</text>
+ <text x="224" y="274" font-size="13">Thursday at 3 works. See you then.</text>
+ <g clip-path="url(#tc)"><rect id="cover" class="a" x="222" y="260" width="264" height="20" fill="#1E1E20"/></g>
+ <rect x="456" y="300" width="64" height="26" rx="13" fill="#F5F5F7"/><text x="488" y="317.500" font-size="12" text-anchor="middle" class="b" style="fill:#1D1D1F">Send</text>
 </g>
-<rect x="90" y="88" width="540" height="300" rx="14" fill="#232325" stroke="#38383A"/>
-<circle cx="110" cy="106" r="4.5" fill="#38383A"/><circle cx="124" cy="106" r="4.5" fill="#38383A"/><circle cx="138" cy="106" r="4.5" fill="#38383A"/>
-<text x="360" y="110" font-size="12" text-anchor="middle" class="q">Inbox</text>
-<path d="M90 124H630M252 124V388" stroke="#38383A"/>
-<rect x="98" y="132" width="146" height="50" rx="8" fill="#2E2E30"/>
-<text x="110" y="153" font-size="12.5" class="b">Anna Mehta</text><text x="110" y="170" font-size="11.5" class="q">Meeting this week?</text>
-<text x="110" y="209" font-size="12.5">Rohan Iyer</text><text x="110" y="226" font-size="11.5" class="q">Invoice 2291</text>
-<text x="110" y="265" font-size="12.5">Priya Nair</text><text x="110" y="282" font-size="11.5" class="q">Design review notes</text>
-<text x="272" y="156" font-size="16" class="b">Meeting this week?</text>
-<text x="272" y="175" font-size="11.5" class="q">Anna Mehta, 10:42</text>
-<text x="272" y="204" font-size="13">Hi, can we meet Thursday at 3?</text>
-<rect x="272" y="220" width="66" height="28" rx="14" fill="#2E2E30"/><text x="305" y="238.500" font-size="12" text-anchor="middle" class="b">Reply</text>
-<g id="reply" class="a">
- <rect x="272" y="262" width="342" height="110" rx="10" fill="#232325" stroke="#38383A"/>
- <text x="286" y="286" font-size="11.500" class="q">To: Anna Mehta</text>
- <text x="286" y="310" font-size="13">Thursday at 3 works. See you then.</text>
- <clipPath id="tc"><rect x="284" y="294" width="322" height="24"/></clipPath>
- <g clip-path="url(#tc)"><rect id="cover" class="a" x="284" y="296" width="264" height="20" fill="#232325"/></g>
- <rect x="538" y="336" width="64" height="26" rx="13" fill="#F5F5F7"/><text x="570" y="353.500" font-size="12" text-anchor="middle" class="b" style="fill:#1D1D1F">Send</text>
+<g class="a" style="animation-name:cap1"><rect x="286" y="185" width="104" height="26" rx="13" fill="#F5F5F7"/><text x="338" y="202.500" font-size="11.500" text-anchor="middle" class="b" style="fill:#1D1D1F">Clicking Reply</text></g>
+<g class="a" style="animation-name:cap2"><rect x="286" y="185" width="112" height="26" rx="13" fill="#F5F5F7"/><text x="342" y="202.500" font-size="11.500" text-anchor="middle" class="b" style="fill:#1D1D1F">Typing the reply</text></g>
+<g class="a" style="animation-name:confirm">
+ <rect x="218" y="296" width="230" height="34" rx="17" fill="#F5F5F7"/>
+ <text x="232" y="317.500" font-size="11.500" class="b" style="fill:#1D1D1F">Send to Anna?</text>
+ <text x="322" y="317.500" font-size="10.500" class="m" style="fill:#1D1D1F;opacity:.6">3 s</text>
+ <text x="352" y="317.500" font-size="11.500" style="fill:#1D1D1F;opacity:.75">Cancel</text>
+ <rect x="398" y="301" width="44" height="24" rx="12" fill="#1D1D1F"/><text x="420" y="317.500" font-size="11.500" text-anchor="middle" class="b">Now</text>
 </g>
-<g id="ask" class="a">
- <rect x="252" y="404" width="216" height="38" rx="19" fill="#232325" stroke="#38383A"/>
- <text x="272" y="428" font-size="13" class="b">Send this to Anna?</text>
- <rect x="408" y="411" width="48" height="24" rx="12" fill="#F5F5F7"/><text x="432" y="427.500" font-size="12" text-anchor="middle" class="b" style="fill:#1D1D1F">Yes</text>
+
+<rect x="572" y="38" width="304" height="424" rx="16" fill="#1E1E20" stroke="#38383A"/>
+<text x="590" y="68" font-size="14" class="b">Wingman</text>
+<g class="a" style="animation-name:st0"><text x="858" y="68" font-size="11" text-anchor="end" class="q">Ready</text></g>
+<g class="a" style="animation-name:st1"><text x="858" y="68" font-size="11" text-anchor="end" class="q">Listening</text></g>
+<g class="a" style="animation-name:st2"><text x="858" y="68" font-size="11" text-anchor="end" class="q">Working</text></g>
+<g class="a" style="animation-name:st3"><text x="858" y="68" font-size="11" text-anchor="end" class="b">Waiting for you</text></g>
+<g class="a" style="animation-name:st4"><text x="858" y="68" font-size="11" text-anchor="end" class="q">Done</text></g>
+<rect x="590" y="82" width="268" height="42" rx="21" fill="#121213"/>
+<circle cx="611" cy="103" r="14" fill="#1E1E20"/>
+<rect x="608.500" y="95.500" width="5" height="9.500" rx="2.500" fill="#F5F5F7"/><path d="M605.500 102.500a5.500 5.500 0 0 0 11 0M611 108v3" fill="none" stroke="#F5F5F7" stroke-width="1.300" stroke-linecap="round"/>
+<circle cx="611" cy="103" r="14" class="a ring" style="animation-name:mic"/>
+<g class="a" style="animation-name:ph"><text x="634" y="107.500" font-size="12.500" class="q">Ask anything</text></g>
+<g class="a" style="animation-name:heard"><text x="634" y="107.500" font-size="11.500">Reply to Anna. Say Thursday works.</text></g>
+<text x="590" y="144" font-size="11" class="q">Hold ⌃Space to talk from any app</text>
+<rect x="590" y="156" width="268" height="30" rx="9" fill="#121213"/><rect x="655" y="158" width="82" height="26" rx="7" fill="#1E1E20"/>
+<text x="623" y="175.500" font-size="11.500" text-anchor="middle">Dry-run</text><text x="696" y="175.500" font-size="11.500" text-anchor="middle" class="b">Background</text><text x="766" y="175.500" font-size="11.500" text-anchor="middle" class="q">Drive</text><text x="826" y="175.500" font-size="11.500" text-anchor="middle">Guide</text>
+<g class="a" style="animation-name:card">
+ <text x="590" y="210" font-size="11" class="q">Now</text>
+ <rect x="590" y="220" width="268" height="176" rx="14" fill="#121213"/>
+ <text x="606" y="247" font-size="13" class="b">Reply to Anna</text>
+ <rect x="796" y="232" width="50" height="22" rx="11" fill="#1E1E20"/><rect x="805" y="240" width="6" height="6" rx="1.500" fill="#F5F5F7"/><text x="816" y="247" font-size="11" class="b">Stop</text>
+ <path d="M614 276V372" stroke="#38383A"/>
 </g>
-<g id="sent" class="a">
- <rect x="290" y="404" width="140" height="38" rx="19" fill="#232325" stroke="#38383A"/>
- <path d="M310 423l5 5 9-10" fill="none" stroke="#F5F5F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="334" y="428" font-size="13" class="b">Sent to Anna</text>
-</g>
-<circle id="r1" class="a ring" cx="303" cy="250" r="12"/>
-<circle id="r2" class="a ring" cx="569" cy="353" r="12"/>
-<circle id="r3" class="a ring" cx="455" cy="424" r="12"/>
-<g id="wing" class="a"><path d="M3 3L25 9.5Q16 16 9.5 25Z" fill="#111" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/></g>
+<g class="a" style="animation-name:d1"><circle cx="614" cy="276" r="7" fill="#1E1E20"/><path d="M610.500 276.5l2.500 2.500 4.500-5" fill="none" stroke="#F5F5F7" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/><text x="630" y="280" font-size="12">Heard “reply to Anna”</text></g>
+<g class="a" style="animation-name:t2"><circle cx="614" cy="300" r="6.500" fill="none" stroke="#A1A1A6" stroke-width="1.200"/><text x="630" y="304" font-size="12" class="q">Click Reply</text></g>
+<g class="a" style="animation-name:d2"><circle cx="614" cy="300" r="7" fill="#1E1E20"/><path d="M610.500 300.5l2.500 2.500 4.500-5" fill="none" stroke="#F5F5F7" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/><text x="630" y="304" font-size="12">Clicked Reply</text></g>
+<g class="a" style="animation-name:t3"><circle cx="614" cy="324" r="6.500" fill="none" stroke="#A1A1A6" stroke-width="1.200"/><text x="630" y="328" font-size="12" class="q">Type the reply</text></g>
+<g class="a" style="animation-name:d3"><circle cx="614" cy="324" r="7" fill="#1E1E20"/><path d="M610.500 324.5l2.500 2.500 4.500-5" fill="none" stroke="#F5F5F7" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/><text x="630" y="328" font-size="12">Typed the reply</text></g>
+<g class="a" style="animation-name:t4"><circle cx="614" cy="348" r="6.500" fill="none" stroke="#A1A1A6" stroke-width="1.200"/><text x="630" y="352" font-size="12" class="q">Press Send</text></g>
+<g class="a" style="animation-name:w4"><circle cx="614" cy="348" r="6" fill="none" stroke="#F5F5F7" stroke-width="2.200"/><text x="630" y="352" font-size="12" class="b">Press Send</text><text x="846" y="352" font-size="10.500" text-anchor="end" class="m">in 3 s</text></g>
+<g class="a" style="animation-name:d4"><circle cx="614" cy="348" r="7" fill="#1E1E20"/><path d="M610.500 348.5l2.500 2.500 4.500-5" fill="none" stroke="#F5F5F7" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/><text x="630" y="352" font-size="12">Pressed Send</text></g>
+<g class="a" style="animation-name:t5"><circle cx="614" cy="372" r="6.500" fill="none" stroke="#A1A1A6" stroke-width="1.200"/><text x="630" y="376" font-size="12" class="q">Check it was sent</text></g>
+<g class="a" style="animation-name:d5"><circle cx="614" cy="372" r="7" fill="#1E1E20"/><path d="M610.500 372.5l2.500 2.500 4.500-5" fill="none" stroke="#F5F5F7" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/><text x="630" y="376" font-size="12">Sent to Anna</text></g>
+<text x="590" y="440" font-size="11" class="q">History</text><text x="640" y="440" font-size="11" class="q">Settings</text><text x="858" y="440" font-size="11" text-anchor="end" class="q">Quit</text>
+
+<circle cx="241" cy="214" r="12" class="a ring" style="animation-name:r1"/>
+<circle cx="420" cy="313" r="12" class="a ring" style="animation-name:r3"/>
+<circle cx="487" cy="317" r="12" class="a ring" style="animation-name:r2"/>
+<g id="wing" class="a"><path d="M3 3L25 9.500Q16 16 9.500 25Z" fill="#111" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/></g>
 </svg>

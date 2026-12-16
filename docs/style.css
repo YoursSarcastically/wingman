@@ -192,5 +192,5 @@ footer a { color: var(--ink2); }
 }
 
 /* The demo: one real request, acted out */
-.demo { display: block; max-width: 860px; margin: 64px auto 0; }
+.demo { display: block; max-width: 980px; margin: 64px auto 0; }
 .demo img { display: block; width: 100%; height: auto; border-radius: 24px; }

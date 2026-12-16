@@ -553,7 +553,7 @@ struct OnboardingView: View {
                 AccessibilityNotification.Announcement(phase.caption).post()
                 do { try await Task.sleep(for: .milliseconds(reduceMotion ? 700 : 1100)) } catch { return }
             }
-            if state.voiceOn { state.playTestReply("Found one result: Jev Lindqvist.") }
+            if state.voiceOn { state.playTestReply("Sent your reply to Anna. Practice only.") }
         }
     }
 
@@ -581,7 +581,7 @@ struct AnyButtonStyle: ButtonStyle {
 
 // MARK: - The practice run
 
-/// The scripted first try: Background mode on a practice directory drawn in
+/// The scripted first try: Background mode on a practice mail drawn in
 /// the window. No model, no capture, no event is posted.
 enum GuidePhase: Int, CaseIterable {
     case idle, asked, clickField, typing, pressSearch, done
@@ -592,11 +592,11 @@ enum GuidePhase: Int, CaseIterable {
 
     var caption: String {
         switch self {
-        case .idle: return "Watch it search a practice app."
-        case .asked: return "You said: search the directory for Jev."
-        case .clickField: return "Clicking the search field"
-        case .typing: return "Typing Jev"
-        case .pressSearch: return "Pressing Search"
+        case .idle: return "Watch it reply in a practice app."
+        case .asked: return "You said: reply to Anna, say Thursday works."
+        case .clickField: return "Clicking the reply field"
+        case .typing: return "Typing the reply"
+        case .pressSearch: return "Pressing Send"
         case .done: return "Done. Your pointer never moved."
         }
     }

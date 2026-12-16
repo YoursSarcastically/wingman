@@ -34,7 +34,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-demo-dark.svg">
-    <img src="assets/wingman-demo-light.svg" alt="A short demo: you say reply to Anna, say Thursday works. Wingman clicks Reply, types the answer, asks before sending, then sends it." width="720">
+    <img src="assets/wingman-demo-light.svg" alt="Wingman demo: you say reply to Anna, say Thursday works. The Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends the email." width="860">
   </picture>
 </p>
 
@@ -62,7 +62,16 @@ esc esc                     stops everything
   </picture>
 </p>
 
-Wingman works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. A fast decision model makes the quick calls, so the big model only plans.
+## What is Wingman?
+
+Wingman is an open-source AI agent for macOS that you control with your voice. It is a computer-use agent: it sees your screen, hears what you say, and clicks, types and scrolls in your apps for you. Use it as a voice assistant for your Mac, for desktop automation, or as an MCP server that lets other agents (Claude Code, Codex, Cursor) use your computer.
+
+- **Any model, any API.** OpenAI (GPT), Anthropic (Claude), Google Gemini, OpenRouter, DeepSeek, or local models with Ollama, LM Studio and vLLM. Any OpenAI-compatible server works too.
+- **Hindi and Hinglish voice commands.** "neeche scroll karo" and "Safari kholo" run instantly, with no model and no API key.
+- **Safe by default.** It asks before it sends, deletes or pays. Press Esc twice to stop everything.
+- **Private.** No telemetry. Speech to text can stay on your Mac.
+
+A fast decision model makes the quick calls, so the big model only plans.
 
 ## Install
 
