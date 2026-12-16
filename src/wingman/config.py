@@ -481,13 +481,10 @@ def load_config(path: str | Path | None = None, overrides: dict[str, Any] | None
         raise ConfigError("runs_dir cannot be blank (check --runs-dir, WINGMAN_RUNS_DIR or the config file)")
     # A zero-length deque silently drops every frame. A turn needs at least one.
     if not 1 <= cfg.ring_size <= sys.maxsize:
-        raise ConfigError(
-            f"ring_size must be between 1 and {sys.maxsize} (check WINGMAN_RING_SIZE or the config file)"
-        )
+        raise ConfigError(f"ring_size must be between 1 and {sys.maxsize} (check WINGMAN_RING_SIZE or the config file)")
     if cfg.max_turns < 0:
         raise ConfigError(
-            "max_turns must be 0 (the mode's default) or more "
-            "(check --max-turns, WINGMAN_MAX_TURNS or the config file)"
+            "max_turns must be 0 (the mode's default) or more (check --max-turns, WINGMAN_MAX_TURNS or the config file)"
         )
     if cfg.frames_per_turn < 1:
         raise ConfigError("frames_per_turn must be at least 1 (check WINGMAN_FRAMES_PER_TURN or the config file)")

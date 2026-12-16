@@ -20,7 +20,9 @@ import re
 from typing import Callable, Optional, Union
 
 _KARO = r"(?:karo|kar\s+do|kar\s+de|kariye|kijiye|karein|karen|karna|kar|करो|कर\s+दो|कर\s+दे|करिए|करिये|कीजिए|कीजिये|करें|करना|कर)"
-_KHOLO = r"(?:kholo|khol\s+do|khol\s+de|kholiye|kholein|kholen|kholna|khol|खोलो|खोल\s+दो|खोल\s+दे|खोलिए|खोलिये|खोलें|खोलना|खोल)"
+_KHOLO = (
+    r"(?:kholo|khol\s+do|khol\s+de|kholiye|kholein|kholen|kholna|khol|खोलो|खोल\s+दो|खोल\s+दे|खोलिए|खोलिये|खोलें|खोलना|खोल)"
+)
 _JAO = r"(?:jao|jaao|jaiye|chalo|चलो|जाओ|जाइए|जाइये)"
 _DOWN = r"(?:neeche|niche|neche|नीचे)"
 _UP = r"(?:upar|uper|oopar|ऊपर|उपर)"
@@ -42,15 +44,37 @@ _TASKY = re.compile(
 )
 
 _AMOUNT = {
-    "thoda": " a bit", "thoda sa": " a bit", "thodi": " a bit", "halka": " a bit", "थोड़ा": " a bit", "थोड़ा सा": " a bit",
-    "bahut": " a lot", "zyada": " a lot", "jyada": " a lot", "बहुत": " a lot", "ज़्यादा": " a lot", "ज्यादा": " a lot",
-    "aur": " more", "और": " more",
+    "thoda": " a bit",
+    "thoda sa": " a bit",
+    "thodi": " a bit",
+    "halka": " a bit",
+    "थोड़ा": " a bit",
+    "थोड़ा सा": " a bit",
+    "bahut": " a lot",
+    "zyada": " a lot",
+    "jyada": " a lot",
+    "बहुत": " a lot",
+    "ज़्यादा": " a lot",
+    "ज्यादा": " a lot",
+    "aur": " more",
+    "और": " more",
 }
 _AMOUNT_RX = "(?:" + "|".join(re.escape(k).replace(r"\ ", r"\s+") for k in sorted(_AMOUNT, key=len, reverse=True)) + ")"
 
 _COUNT = {
-    "ek": "one", "do": "two", "teen": "three", "char": "four", "chaar": "four", "paanch": "five", "panch": "five",
-    "एक": "one", "दो": "two", "तीन": "three", "चार": "four", "पांच": "five", "पाँच": "five",
+    "ek": "one",
+    "do": "two",
+    "teen": "three",
+    "char": "four",
+    "chaar": "four",
+    "paanch": "five",
+    "panch": "five",
+    "एक": "one",
+    "दो": "two",
+    "तीन": "three",
+    "चार": "four",
+    "पांच": "five",
+    "पाँच": "five",
 }
 _COUNT_RX = "(?:" + "|".join(map(re.escape, _COUNT)) + ")"
 
