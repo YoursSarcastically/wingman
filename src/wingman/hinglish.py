@@ -123,7 +123,10 @@ def _rules() -> list:
         (rf"{_SCROLL}\s+{amt}(?P<dir>{_DOWN}|{_UP})(?:\s+{_KARO})?", _scroll),
         (rf"{amt}(?P<dir>{_DOWN}|{_UP})\s+(?:{_KARO}|{_JAO})", _scroll),
         # pages: "ek page neeche", "neeche do page", "aadha page upar", "agla page"
-        (rf"(?:(?P<n>{_COUNT_RX}|aadha|adha|आधा)\s+)?{_PAGE}\s+(?P<dir>{_DOWN}|{_UP})(?:\s+(?:{_KARO}|{_JAO}))?", _pages),
+        (
+            rf"(?:(?P<n>{_COUNT_RX}|aadha|adha|आधा)\s+)?{_PAGE}\s+(?P<dir>{_DOWN}|{_UP})(?:\s+(?:{_KARO}|{_JAO}))?",
+            _pages,
+        ),
         (rf"(?P<dir>{_DOWN}|{_UP})\s+(?P<n>{_COUNT_RX}|aadha|adha|आधा)\s+{_PAGE}(?:\s+(?:{_KARO}|{_JAO}))?", _pages),
         (rf"(?:agla|agli|अगला|अगली)\s+{_PAGE}", "page down"),
         (rf"(?:pichla|pichhla|pichli|पिछला|पिछली)\s+{_PAGE}", "page up"),
