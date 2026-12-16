@@ -8,10 +8,6 @@
 
 use std::time::Duration;
 
-use wingman_client_core::backend::Input;
-use wingman_client_core::plan::{Held, PlannedEvent};
-use wingman_client_core::privacy::TargetBinding;
-use wingman_client_core::protocol::Mode;
 use windows::Win32::Foundation::{HWND, LPARAM, POINT, WPARAM};
 use windows::Win32::Graphics::Gdi::ScreenToClient;
 use windows::Win32::UI::Input::KeyboardAndMouse::{
@@ -22,6 +18,10 @@ use windows::Win32::UI::WindowsAndMessaging::{
     GUITHREADINFO, GetCursorPos, GetForegroundWindow, GetGUIThreadInfo, GetSystemMetrics, GetWindowThreadProcessId,
     PostMessageW, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN, SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, WindowFromPoint,
 };
+use wingman_client_core::backend::Input;
+use wingman_client_core::plan::{Held, PlannedEvent};
+use wingman_client_core::privacy::TargetBinding;
+use wingman_client_core::protocol::Mode;
 
 use super::probe;
 use crate::background::{self, Msg};

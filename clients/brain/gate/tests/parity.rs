@@ -21,10 +21,10 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::path::PathBuf;
 
 use fancy_regex::Regex;
+use serde_json::{Value, json};
 use wingman_gate::pattern::{Flags, translate};
 use wingman_gate::pyclass;
 use wingman_gate::{Command, Platform, Rules, deny_text, normalize_for_deny, windows_deny_text};
-use serde_json::{Value, json};
 
 /// `tests/pending_rust.json`: rule cases (by input) and texts where Python
 /// is stricter until a Python gate fix is ported, each with its PR.
