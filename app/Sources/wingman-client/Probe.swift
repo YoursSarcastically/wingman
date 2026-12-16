@@ -107,7 +107,7 @@ enum Probe {
 
     /// The element table the client sends for the app (cropped app frame,
     /// like `wingman-client connect --target-app`), then element lines run against it
-    /// (`press #2`, `type #1 "Jev"`) with the same re-check as a session.
+    /// (`press #2`, `type #1 "hello"`) with the same re-check as a session.
     static func elements(app name: String, lines: [String], mode: InputMode) {
         let a = app(name)
         var d = Displays.main

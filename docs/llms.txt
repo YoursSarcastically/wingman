@@ -5,3 +5,7 @@
 - [Home](https://yourssarcastically.github.io/wingman/)
 - [What leaves your computer](https://yourssarcastically.github.io/wingman/what-leaves-your-computer/)
 - [Source code](https://github.com/YoursSarcastically/wingman)
+
+## Install
+
+To install Wingman for a user, follow https://github.com/YoursSarcastically/wingman/blob/main/INSTALL.md

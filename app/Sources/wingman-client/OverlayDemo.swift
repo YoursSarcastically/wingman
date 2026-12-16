@@ -72,33 +72,33 @@ enum OverlayDemo {
         case "listening":
             at(0.6) { m.setLabel("Listening"); m.transcript("search for Je") }
         case "thinking":
-            at(0.6) { m.setLabel("Thinking"); m.say("search for Jev") }
+            at(0.6) { m.setLabel("Thinking"); m.say("search for Anna") }
         case "working":
             at(0.4) { m.setLabel("Working", detail: "Typing in Search"); m.fly(to: field) }
-            at(1.6) { card.query = "Jev"; m.fly(to: button) }
+            at(1.6) { card.query = "Anna"; m.fly(to: button) }
             at(2.3) { m.fly(to: field) }
             at(3.0) { m.fly(to: button) }
         case "waiting":
-            at(0.2) { m.fly(to: button); card.query = "Jev" }
+            at(0.2) { m.fly(to: button); card.query = "Anna" }
             at(1.4) { m.requestConfirm(id: "demo", summary: "Press Search", countdown: 30) }
         case "paused":
             at(0.6) { m.setLabel("Paused") }
         case "error":
             at(0.6) { m.showError("Can't find Search") }
         case "done":
-            at(0.2) { m.fly(to: button); card.query = "Jev" }
-            at(1.3) { card.result = "Results for Jev"; m.set(state: .done); m.say("Found Jev. One result.") }
+            at(0.2) { m.fly(to: button); card.query = "Anna" }
+            at(1.3) { card.result = "Results for Anna"; m.set(state: .done); m.say("Found Anna. One result.") }
         default:  // the whole sequence
-            at(0.3) { m.setLabel("Listening"); m.transcript("search for Jev") }
+            at(0.3) { m.setLabel("Listening"); m.transcript("search for Anna") }
             at(2.0) { m.setLabel("Thinking") }
             at(3.0) { m.setLabel("Working", detail: "Typing in Search"); m.fly(to: field) }
-            at(4.4) { card.query = "Jev"; m.fly(to: button) }
+            at(4.4) { card.query = "Anna"; m.fly(to: button) }
             at(5.6) { m.requestConfirm(id: "demo", summary: "Press Search", countdown: 3) }
             m.onConfirm = { _, ok in
                 if ok {
-                    card.result = "Results for Jev"
+                    card.result = "Results for Anna"
                     m.set(state: .done)
-                    m.say("Found Jev. One result.")
+                    m.say("Found Anna. One result.")
                 }
             }
             at(9.5) { m.answerConfirm(true) }

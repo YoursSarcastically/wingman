@@ -10,7 +10,7 @@ struct Step: Identifiable, Codable, Equatable {
     enum Status: String, Codable { case done, active, waiting, todo, failed }
     var id: String  // cmd_id
     var line: String
-    var text: String  // plain words: "Typed \"Jev\""
+    var text: String  // plain words: "Typed \"hello\""
     var status: Status
     var ok = true
     var via = ""

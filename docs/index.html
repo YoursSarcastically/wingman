@@ -42,84 +42,90 @@
 
 <main>
 <div class="hero wrap">
+  <p class="pill"><i></i>Free and open source for Mac</p>
   <h1>Talk.<br>It clicks.</h1>
-  <p class="lede">Wingman sees your screen, hears you, and does the work on your Mac.</p>
+  <p class="lede">Wingman is an AI that uses your Mac for you. Say what you want. Watch it get done.</p>
   <div class="cta">
     <a class="btn primary" href="#setup">Get Wingman</a>
-    <a class="btn quiet" href="https://github.com/YoursSarcastically/wingman">View source</a>
+    <a class="btn quiet" href="https://github.com/YoursSarcastically/wingman">View on GitHub</a>
   </div>
-  <p class="fine">Free and open source. macOS 14 or later.</p>
 
   <picture class="demo">
     <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-demo-dark.svg">
-    <img src="assets/wingman-demo-light.svg" width="900" height="480" alt="Wingman demo: you say reply to Anna, say Thursday works. The Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends the email.">
+    <img src="assets/wingman-demo-light.svg" width="900" height="480" alt="Wingman demo: you say reply to Anna, say Thursday works. In Gmail, the Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends the email.">
   </picture>
 </div>
 
 <section class="wrap reveal" id="how">
   <p class="eyebrow">How it works</p>
   <h2>It sees. It hears. It acts.</h2>
-  <div class="three">
-    <div><h3>Sees</h3><p>Your screen streams to the model you pick. Only frames that changed are sent.</p></div>
-    <div><h3>Hears</h3><p>Hold <kbd>⌃ Space</kbd> and speak. It starts before you finish the sentence.</p></div>
-    <div><h3>Acts</h3><p>It clicks and types inside the app. Your own pointer never moves.</p></div>
-  </div>
-</section>
-
-<section class="wrap reveal center">
-  <p class="eyebrow">Made for how India talks</p>
-  <h2>English, Hindi, or both at once.</h2>
-  <p>Simple commands run in a millisecond, with no model and no key.</p>
-  <div class="say" aria-label="Example commands">
-    <span>neeche scroll karo</span><span>Safari kholo</span><span>agla tab</span><span>नीचे स्क्रॉल करो</span><span>scroll down</span><span>wapas jao</span><span>zoom in karo</span><span>phir se</span>
+  <div class="cards">
+    <div class="card"><span>01</span><h3>Sees</h3><p>It looks at your screen, the same way you do.</p></div>
+    <div class="card"><span>02</span><h3>Hears</h3><p>Hold <kbd>⌃ Space</kbd> and talk. No typing, no menus.</p></div>
+    <div class="card"><span>03</span><h3>Acts</h3><p>It clicks, types and scrolls for you, in any app.</p></div>
   </div>
 </section>
 
 <section class="wrap reveal">
-  <p class="eyebrow">The app</p>
-  <h2>One field. Four modes. Nothing else.</h2>
+  <p class="eyebrow">Just say it</p>
+  <h2>Say it like you would to a person.</h2>
+  <div class="asks">
+    <p class="big">“Reply to Anna. Say Thursday works.”</p>
+    <p>“Find last month’s invoice and open it.”</p>
+    <p>“Rename these files by date.”</p>
+    <p>“Fill this form with my details.”</p>
+    <p class="big">“Neeche scroll karo.”</p>
+    <p>“Safari kholo.”</p>
+    <p>“Agla tab.”</p>
+  </div>
+  <p class="note">English, Hindi or Hinglish. Speak the way you already do.</p>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow">You stay in charge</p>
+  <h2>Helpful. Never out of control.</h2>
+  <div class="cards">
+    <div class="card"><h3>Asks first</h3><p>Before it sends, deletes or pays, it waits for your yes.</p></div>
+    <div class="card"><h3>Stops at once</h3><p>Press <kbd>esc</kbd> twice. Everything stops.</p></div>
+    <div class="card"><h3>Stays private</h3><p>No tracking. You choose what it can see.</p></div>
+  </div>
+</section>
+
+<section class="wrap reveal">
   <div class="shots">
     <figure>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-popover-dark.png">
-        <img src="assets/wingman-popover-light.png" alt="The Wingman menu bar popover: an Ask anything field, a mode switch and the steps of a running task." width="360" height="664" loading="lazy">
+        <img src="assets/wingman-popover-light.png" alt="The Wingman menu bar panel: an Ask anything field, a mode switch and the steps of a task." width="360" height="664" loading="lazy">
       </picture>
-      <figcaption>Lives in the menu bar.</figcaption>
+      <figcaption>Lives quietly in your menu bar.</figcaption>
     </figure>
     <figure>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-practice-dark.png">
-        <img src="assets/wingman-practice-light.png" alt="Wingman setup, last step: a practice app where the pointer types into a search field." width="720" height="700" loading="lazy">
+        <img src="assets/wingman-practice-light.png" alt="Wingman setup, last step: a practice mail where the pointer types a reply." width="720" height="700" loading="lazy">
       </picture>
-      <figcaption>Try it on a practice app first. Nothing on your Mac is touched.</figcaption>
+      <figcaption>Try it on a practice screen first. Nothing on your Mac is touched.</figcaption>
     </figure>
   </div>
+  <p class="note">Works with the AI you already use: ChatGPT, Claude, Gemini, or one that runs on your Mac.</p>
 </section>
 
-<section class="wrap reveal">
-  <p class="eyebrow">Why Wingman</p>
-  <h2>Yours, all the way down.</h2>
-  <ul class="list">
-    <li><b>Any model</b><span>OpenAI, Anthropic, Gemini, OpenRouter, or a model on your own Mac. Or your ChatGPT plan, with no API key.</span></li>
-    <li><b>Stays out of your way</b><span>Background mode works inside another app while you keep working. Guide mode only points and explains.</span></li>
-    <li><b>Asks before what you cannot undo</b><span>Sending, deleting, paying and passwords need your yes. Press <kbd>esc</kbd> twice to stop everything.</span></li>
-    <li><b>Private when you want</b><span>Share one app instead of the whole screen. Keep speech on your Mac. No telemetry, ever.</span></li>
-    <li><b>Open source</b><span>MIT licensed. Read every line, change anything, run it your way.</span></li>
-  </ul>
-</section>
-
-<section class="wrap reveal center" id="setup">
-  <p class="eyebrow">Setup</p>
-  <h2>Ready in two minutes.</h2>
-  <ol class="steps" style="text-align:left">
-    <li><b>Build</b><span>One command in Terminal builds the app on your Mac.</span></li>
-    <li><b>Allow</b><span>Three permissions. Each button opens the right page for you.</span></li>
-    <li><b>Talk</b><span>Hold <kbd>⌃ Space</kbd> in any app and say what you want.</span></li>
-  </ol>
-  <p class="muted small" style="margin-top:44px">Paste this in Terminal. Needs the Command Line Tools and Python 3.11 or uv.</p>
-  <div class="cmd">
-    <code id="cmd">git clone https://github.com/YoursSarcastically/wingman &amp;&amp; cd wingman &amp;&amp; make app</code>
-    <button class="btn primary small" id="copy" type="button">Copy</button>
+<section class="wrap reveal" id="setup">
+  <div class="install">
+    <p class="eyebrow">Setup</p>
+    <h2>Ask Claude to install it.</h2>
+    <p>Paste this into Claude Code. It sets up Wingman as a native Mac app for you.</p>
+    <div class="prompt">
+      <p id="cmd">Install Wingman on my Mac as a native app. Follow INSTALL.md at https://github.com/YoursSarcastically/wingman, then open it.</p>
+      <button class="btn small" id="copy" type="button">Copy prompt</button>
+    </div>
+    <ol class="steps">
+      <li><b>Copy</b><span>Copy the prompt above.</span></li>
+      <li><b>Paste</b><span>Give it to Claude Code. It does the setup.</span></li>
+      <li><b>Talk</b><span>Hold <kbd>⌃ Space</kbd> and say what you want.</span></li>
+    </ol>
+    <p class="fine">Needs macOS 14 or later. Prefer to do it yourself? <a href="https://github.com/YoursSarcastically/wingman/blob/main/INSTALL.md">Follow the steps</a>.</p>
   </div>
 </section>
 </main>
@@ -145,7 +151,7 @@
   copy.addEventListener('click', function () {
     navigator.clipboard.writeText(document.getElementById('cmd').textContent).then(function () {
       copy.textContent = 'Copied';
-      setTimeout(function () { copy.textContent = 'Copy'; }, 1600);
+      setTimeout(function () { copy.textContent = 'Copy prompt'; }, 1600);
     });
   });
 

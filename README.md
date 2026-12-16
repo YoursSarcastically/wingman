@@ -34,7 +34,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-demo-dark.svg">
-    <img src="assets/wingman-demo-light.svg" alt="Wingman demo: you say reply to Anna, say Thursday works. The Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends the email." width="860">
+    <img src="assets/wingman-demo-light.svg" alt="Wingman demo: you say reply to Anna, say Thursday works. In Gmail, the Wingman menu bar panel lists each step while the pointer clicks Reply, types the answer, waits for your OK, then sends the email." width="860">
   </picture>
 </p>
 
@@ -75,12 +75,18 @@ A fast decision model makes the quick calls, so the big model only plans.
 
 ## Install
 
-Needs macOS 14 or later, the Command Line Tools (`xcode-select --install`, no Xcode) and Python 3.11+ or [uv](https://docs.astral.sh/uv/).
+**Ask Claude to install it.** Paste this into Claude Code (or any coding agent). It sets up Wingman as a native Mac app for you.
+
+```text
+Install Wingman on my Mac as a native app. Follow INSTALL.md at https://github.com/YoursSarcastically/wingman, then open it.
+```
+
+Or do it yourself. You need macOS 14 or later, the Command Line Tools (`xcode-select --install`, no Xcode) and Python 3.11+ or [uv](https://docs.astral.sh/uv/). Full steps are in [INSTALL.md](INSTALL.md).
 
 ```bash
-git clone https://github.com/YoursSarcastically/wingman && cd wingman
+git clone https://github.com/YoursSarcastically/wingman ~/wingman && cd ~/wingman
 make app                      # Python brain in .venv + Wingman.app, one command
-open app/build/Wingman.app
+cp -R app/build/Wingman.app /Applications/ && open /Applications/Wingman.app
 ```
 
 > [!NOTE]
@@ -158,14 +164,14 @@ Dry run on your real screen. It prints the commands and the OS events they would
 
 ```bash
 export OPENROUTER_API_KEY=...       # and OPENAI_API_KEY for the decision model
-wingman run --dry-run --text "search for Jev in the browser" \
+wingman run --dry-run --text "find the latest invoice in Mail" \
   --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
 ```
 
 When the dry run looks right, go live. Wingman asks you to confirm first. Press **Esc twice** within one second to stop everything; touching the mouse or keyboard pauses the agent.
 
 ```bash
-wingman run --live --text "search for Jev in the browser" \
+wingman run --live --text "find the latest invoice in Mail" \
   --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
 ```
 
@@ -276,7 +282,7 @@ The companion shows what Wingman is doing at a glance:
 
 In Background mode, Wingman checks that Cmd+A selected the entire text field before replacing its contents.
 
-Background mode is tested end to end against `FixtureApp`, a small test app in the package: Wingman typed into its search field and pressed Search, the result label read back "Results for Jev" through Accessibility, and the frontmost app stayed the same.
+Background mode is tested end to end against `FixtureApp`, a small test app in the package: Wingman typed into its search field and pressed Search, the result label read back the search through Accessibility, and the frontmost app stayed the same.
 
 For scripts and CI there is a headless client with the same stack and no UI:
 
