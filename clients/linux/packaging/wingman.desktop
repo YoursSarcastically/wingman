@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Wingman
+Comment=Open-source computer-use agent: full screen by default, Private mode for one app
+Exec=wingman
+Icon=wingman
+Terminal=true
+Categories=Utility;

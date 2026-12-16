@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wingman. Talk. It clicks.</title>
+<meta name="description" content="Wingman is an open-source voice and screen agent for your Mac. Say what you want, in English or Hinglish, and it does it. Works with any model. Built in India.">
+<link rel="canonical" href="https://yourssarcastically.github.io/wingman/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wingman">
+<meta property="og:title" content="Wingman. Talk. It clicks.">
+<meta property="og:description" content="An open-source voice and screen agent for your Mac. English or Hinglish. Any model.">
+<meta property="og:url" content="https://yourssarcastically.github.io/wingman/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Wingman home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 3 L25 9.5 Q16 16 9.5 25 Z"/></svg>
+      Wingman
+    </a>
+    <nav aria-label="Main">
+      <a class="hide-s" href="#how">How it works</a>
+      <a class="hide-s" href="#setup">Setup</a>
+      <a class="hide-s" href="what-leaves-your-computer/">Privacy</a>
+      <a class="hide-s" href="https://github.com/YoursSarcastically/wingman">GitHub</a>
+      <a class="btn primary small" href="#setup">Get Wingman</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero wrap">
+  <h1>Talk.<br>It clicks.</h1>
+  <p class="lede">Wingman sees your screen, hears you, and does the work on your Mac.</p>
+  <div class="cta">
+    <a class="btn primary" href="#setup">Get Wingman</a>
+    <a class="btn quiet" href="https://github.com/YoursSarcastically/wingman">View source</a>
+  </div>
+  <p class="fine">Free and open source. macOS 14 or later.</p>
+
+  <div class="stage" id="stage" aria-label="A short demo: you say search for Jev, and the Wingman pointer clicks the search field, types Jev and presses Search." role="img">
+    <div class="said"><i></i><span class="on" id="said">Hold ⌃Space and talk</span></div>
+    <div class="win">
+      <div class="bar"><b></b><b></b><b></b></div>
+      <div class="row">
+        <div class="field" id="field">Search people</div>
+        <div class="go" id="go">Search</div>
+      </div>
+      <div class="result" id="result">&nbsp;</div>
+    </div>
+    <svg class="wing" id="wing" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 3 L25 9.5 Q16 16 9.5 25 Z"/></svg>
+  </div>
+</div>
+
+<section class="wrap reveal" id="how">
+  <p class="eyebrow">How it works</p>
+  <h2>It sees. It hears. It acts.</h2>
+  <div class="three">
+    <div><h3>Sees</h3><p>Your screen streams to the model you pick. Only frames that changed are sent.</p></div>
+    <div><h3>Hears</h3><p>Hold <kbd>⌃ Space</kbd> and speak. It starts before you finish the sentence.</p></div>
+    <div><h3>Acts</h3><p>It clicks and types inside the app. Your own pointer never moves.</p></div>
+  </div>
+</section>
+
+<section class="wrap reveal center">
+  <p class="eyebrow">Made for how India talks</p>
+  <h2>English, Hindi, or both at once.</h2>
+  <p>Simple commands run in a millisecond, with no model and no key.</p>
+  <div class="say" aria-label="Example commands">
+    <span>neeche scroll karo</span><span>Safari kholo</span><span>agla tab</span><span>नीचे स्क्रॉल करो</span><span>scroll down</span><span>wapas jao</span><span>zoom in karo</span><span>phir se</span>
+  </div>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow">The app</p>
+  <h2>One field. Four modes. Nothing else.</h2>
+  <div class="shots">
+    <figure>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-popover-dark.png">
+        <img src="assets/wingman-popover-light.png" alt="The Wingman menu bar popover: an Ask anything field, a mode switch and the steps of a running task." width="360" height="664" loading="lazy">
+      </picture>
+      <figcaption>Lives in the menu bar.</figcaption>
+    </figure>
+    <figure>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-practice-dark.png">
+        <img src="assets/wingman-practice-light.png" alt="Wingman setup, last step: a practice app where the pointer types into a search field." width="720" height="700" loading="lazy">
+      </picture>
+      <figcaption>Try it on a practice app first. Nothing on your Mac is touched.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap reveal">
+  <p class="eyebrow">Why Wingman</p>
+  <h2>Yours, all the way down.</h2>
+  <ul class="list">
+    <li><b>Any model</b><span>OpenAI, Anthropic, Gemini, OpenRouter, or a model on your own Mac. Or your ChatGPT plan, with no API key.</span></li>
+    <li><b>Stays out of your way</b><span>Background mode works inside another app while you keep working. Guide mode only points and explains.</span></li>
+    <li><b>Asks before what you cannot undo</b><span>Sending, deleting, paying and passwords need your yes. Press <kbd>esc</kbd> twice to stop everything.</span></li>
+    <li><b>Private when you want</b><span>Share one app instead of the whole screen. Keep speech on your Mac. No telemetry, ever.</span></li>
+    <li><b>Open source</b><span>MIT licensed. Read every line, change anything, run it your way.</span></li>
+  </ul>
+</section>
+
+<section class="wrap reveal center" id="setup">
+  <p class="eyebrow">Setup</p>
+  <h2>Ready in two minutes.</h2>
+  <ol class="steps" style="text-align:left">
+    <li><b>Build</b><span>One command in Terminal builds the app on your Mac.</span></li>
+    <li><b>Allow</b><span>Three permissions. Each button opens the right page for you.</span></li>
+    <li><b>Talk</b><span>Hold <kbd>⌃ Space</kbd> in any app and say what you want.</span></li>
+  </ol>
+  <p class="muted small" style="margin-top:44px">Paste this in Terminal. Needs the Command Line Tools and Python 3.11 or uv.</p>
+  <div class="cmd">
+    <code id="cmd">git clone https://github.com/YoursSarcastically/wingman &amp;&amp; cd wingman &amp;&amp; make app</code>
+    <button class="btn primary small" id="copy" type="button">Copy</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Wingman is open source under the MIT license. Built in India. Not affiliated with OpenAI, Anthropic or Google.</span>
+    <span><a href="what-leaves-your-computer/">Privacy</a> · <a href="https://github.com/YoursSarcastically/wingman">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var top = document.getElementById('top');
+  addEventListener('scroll', function () { top.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+  var copy = document.getElementById('copy');
+  copy.addEventListener('click', function () {
+    navigator.clipboard.writeText(document.getElementById('cmd').textContent).then(function () {
+      copy.textContent = 'Copied';
+      setTimeout(function () { copy.textContent = 'Copy'; }, 1600);
+    });
+  });
+
+  // The stage: one request, acted out. Positions are read from the layout, so it holds at any width.
+  var stage = document.getElementById('stage'), wing = document.getElementById('wing');
+  var field = document.getElementById('field'), go = document.getElementById('go');
+  var said = document.getElementById('said'), result = document.getElementById('result');
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function at(el, fx, fy) {
+    var s = stage.getBoundingClientRect(), r = el.getBoundingClientRect();
+    wing.style.setProperty('--x', (r.left - s.left + r.width * fx - 3) + 'px');
+    wing.style.setProperty('--y', (r.top - s.top + r.height * fy - 3) + 'px');
+  }
+  function rest() {
+    var s = stage.getBoundingClientRect();
+    wing.style.setProperty('--x', (s.width * 0.82) + 'px');
+    wing.style.setProperty('--y', (s.height * 0.8) + 'px');
+  }
+  function wait(ms) { return new Promise(function (ok) { setTimeout(ok, ms); }); }
+  async function type(el, text) {
+    el.textContent = '';
+    for (var i = 0; i < text.length; i++) { el.textContent += text[i]; await wait(110); }
+  }
+  async function play() {
+    for (;;) {
+      field.textContent = 'Search people'; field.classList.remove('focus');
+      result.innerHTML = '&nbsp;'; result.classList.remove('ok');
+      said.textContent = 'Hold ⌃Space and talk'; rest();
+      await wait(1800);
+      said.textContent = '“Search for Jev”';
+      await wait(1100);
+      at(field, 0.3, 0.5); await wait(1000);
+      field.classList.add('focus');
+      await type(field, 'Jev'); await wait(350);
+      at(go, 0.5, 0.5); await wait(1000);
+      go.classList.add('down'); await wait(180); go.classList.remove('down');
+      result.textContent = '1 result: Jev Lindqvist'; result.classList.add('ok');
+      said.textContent = 'Done. Your pointer never moved.';
+      await wait(2800);
+    }
+  }
+  if (still) {
+    field.textContent = 'Jev'; field.classList.add('focus');
+    result.textContent = '1 result: Jev Lindqvist'; result.classList.add('ok');
+    said.textContent = '“Search for Jev”';
+    at(go, 0.5, 0.5);
+  } else {
+    rest(); play();
+  }
+})();
+</script>
+</body>
+</html>

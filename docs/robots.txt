@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yourssarcastically.github.io/wingman/sitemap.xml

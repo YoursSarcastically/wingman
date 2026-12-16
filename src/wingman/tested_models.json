@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the Wingman benchmark (item 395). wingman models marks them 'tested with Wingman'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}

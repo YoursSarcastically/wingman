@@ -1,0 +1,7 @@
+# Wingman
+
+> Wingman is an open-source (MIT) voice and screen agent for macOS. You talk, in English, Hindi or Hinglish, and it clicks and types for you. It works with any model: OpenAI, Anthropic, Gemini, OpenRouter, or a local model.
+
+- [Home](https://yourssarcastically.github.io/wingman/)
+- [What leaves your computer](https://yourssarcastically.github.io/wingman/what-leaves-your-computer/)
+- [Source code](https://github.com/YoursSarcastically/wingman)
