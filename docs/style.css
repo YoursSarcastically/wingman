@@ -190,3 +190,7 @@ footer a { color: var(--ink2); }
   .wing { transition: none; }
   .said i { animation: none; }
 }
+
+/* The demo: one real request, acted out */
+.demo { display: block; max-width: 860px; margin: 64px auto 0; }
+.demo img { display: block; width: 100%; height: auto; border-radius: 24px; }

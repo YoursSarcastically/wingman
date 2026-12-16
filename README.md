@@ -33,8 +33,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-practice-dark.png">
-    <img src="assets/wingman-practice-light.png" alt="Wingman setup: the practice step, where it plans on your real screen and clicks nothing." width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wingman-demo-dark.svg">
+    <img src="assets/wingman-demo-light.svg" alt="A short demo: you say reply to Anna, say Thursday works. Wingman clicks Reply, types the answer, asks before sending, then sends it." width="720">
   </picture>
 </p>
 
